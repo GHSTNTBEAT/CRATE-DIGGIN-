@@ -1,0 +1,21 @@
+<!doctype html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>CRATE DIGGER</title><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-192.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black"><meta name="theme-color" content="#111111"><link rel="stylesheet" href="style.css"></head><body>
+<header><b>[ CRATE DIGGER ]</b><nav><button data-t="dig" class="on">DIG</button><button data-t="crate">CRATE</button><button data-t="dna">DNA</button><button data-t="src">SRC</button></nav></header>
+<main>
+<section id="dig">
+<form id="sf"><input id="q" placeholder="SEARCH MUSIC / ARTIST / RECORD" autocomplete="off"><button>GO</button></form>
+<div id="flt"></div><div id="msg"></div>
+<div class="pw"><div id="yt"></div></div>
+<h2 id="ti"></h2><p id="in"></p><p id="rl" class="ac"></p>
+<div class="r"><button id="pv">PREV</button><button id="pp">PLAY/PAUSE</button><button id="nx">NEXT</button></div>
+<div class="r"><select id="fs"></select><button id="sv">SAVE TO CRATE</button></div>
+<div class="r"><button id="yo">OPEN YOUTUBE</button><button id="dd">DEEP DIG</button><button id="as">+SRC</button></div>
+<details><summary>INFO</summary><pre id="ds"></pre></details>
+</section>
+<section id="crate" hidden><div class="r"><select id="cf"></select></div>
+<div class="r"><button id="fn">NEW</button><button id="fr">RENAME</button><button id="fd">DELETE</button><button id="fp">DUPLICATE</button></div>
+<div class="r"><button id="ex">EXPORT JSON</button><label class="b">IMPORT<input id="im" type="file" accept=".json" hidden></label></div><div id="ci"></div></section>
+<section id="dna" hidden><p>Inserisci titolo/artista oppure un link YouTube. Nessun sample viene dichiarato identificato: se conosci la fonte scrivila sotto.</p>
+<input id="d1" placeholder="TITOLO / ARTISTA / LINK YOUTUBE"><input id="d2" placeholder="SAMPLE ORIGINALE (artista - brano), opzionale"><button id="dg">TROVA</button></section>
+<section id="src" hidden><form id="af" class="r"><input id="an" placeholder="NOME CANALE"><button>ADD</button></form><div id="sl"></div></section>
+</main>
+<script src="sources.js"></script><script src="app.js"></script><script src="https://www.youtube.com/iframe_api" async></script></body></html>

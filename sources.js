@@ -1,0 +1,2 @@
+// Archivio iniziale: NESSUN ID inventato. Verifica ogni canale dalla scheda SRC (richiede il proxy /api configurato).
+const SEEDS=["Vinyle Archéologie","Ricardo Maraña","Teen en Tander","Smell The Crates","Sonne Immage","Musical Treasure","André Navarro","Growingbin","Peaceful Productions","Ceramic Fish Records"].map(n=>({name:n,cat:"sample digging (da confermare)",countries:"",id:null,status:"da verificare",checked:null}));
